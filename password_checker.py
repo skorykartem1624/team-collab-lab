@@ -1,4 +1,5 @@
 def check_password_strength(password: str) -> str:
+    """Return password strength ('Weak', 'Medium', or 'Strong')."""
     if len(password) < 8:
         return "Weak"
 

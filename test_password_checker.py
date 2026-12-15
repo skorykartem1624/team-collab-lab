@@ -3,6 +3,8 @@ from password_checker import check_password_strength
 
 
 class TestPasswordChecker(unittest.TestCase):
+    """Unit tests for check_password_strength."""
+
     def test_empty_string_is_weak(self):
         self.assertEqual(check_password_strength(""), "Weak")
 
