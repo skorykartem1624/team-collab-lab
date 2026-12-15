@@ -1,5 +1,5 @@
 def check_password_strength(password: str) -> str:
-    if len(password) < 8:
+    if len(password) < 6:
         return "Weak"
 
     has_digit = any(ch.isdigit() for ch in password)
